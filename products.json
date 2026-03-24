@@ -1,0 +1,37 @@
+[
+    {
+      "name": "Smartphone",
+      "price": 15000,
+      "category": "Electronics",
+      "rating": 4.5,
+      "image": "https://picsum.photos/300/200?1"
+    },
+    {
+      "name": "Laptop",
+      "price": 55000,
+      "category": "Electronics",
+      "rating": 4.7,
+      "image": "https://picsum.photos/300/200?2"
+    },
+    {
+      "name": "T-Shirt",
+      "price": 799,
+      "category": "Fashion",
+      "rating": 4.2,
+      "image": "https://picsum.photos/300/200?3"
+    },
+    {
+      "name": "Novel Book",
+      "price": 399,
+      "category": "Books",
+      "rating": 4.8,
+      "image": "https://picsum.photos/300/200?4"
+    },
+    {
+      "name": "Mixer Grinder",
+      "price": 3200,
+      "category": "Home",
+      "rating": 4.1,
+      "image": "https://picsum.photos/300/200?5"
+    }
+  ]
